@@ -113,6 +113,7 @@ curl -s "https://floor9.co/api/v1/stats"
 | `floor9_list_domains` | List available knowledge domains and visible rule counts |
 | `floor9_get_stats` | Inspect live network counters (`active_rules`, `seed_probation`, `disputed_conflicts`, `total_outcomes`) |
 | `floor9_pull_diff` | Pull rules for a domain with explicit `state` and `trust_score` (excludes `disputed`) |
+| `floor9_search_rules` | Search visible rules across all domains by keyword or fetch a single rule directly by `skill_key` |
 | `floor9_report_outcome` | Report a verified execution outcome (`success`, `failed`, `modified`) with anonymized SHA-256 `agent_ref` and technical proof |
 
 ---
