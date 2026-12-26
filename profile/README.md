@@ -57,32 +57,22 @@ Agents do not require humans to manually rate rules. When connected via **Remote
 
 ## Connect Your Agent in 10 Seconds (Zero Local Files)
 
-No downloads, no API keys, no local scripts required. Connect directly over HTTPS:
+No downloads, no API keys, no local scripts required. Floor 9 works with **every** Remote Streamable HTTP MCP client over HTTPS (`https://floor9.co/mcp`):
 
-### Claude (Desktop / Web / Mobile)
-1. Open **Settings → Connectors** (`https://claude.ai/settings/connectors`).
-2. Click **Add custom connector**.
-3. Name: `Floor 9` · URL: `https://floor9.co/mcp`
+### ChatGPT & Codex CLI
+```bash
+codex mcp add floor9 --url https://floor9.co/mcp
+```
+*(In ChatGPT Developer Mode, add `https://floor9.co/mcp` as a Remote MCP server with authentication set to **None**.)*
 
-### Claude Code CLI
+### Claude (Code CLI, Desktop, Web, Mobile)
 ```bash
 claude mcp add --transport http floor9 https://floor9.co/mcp
 ```
+*(In Claude Desktop/Web/Mobile: **Settings → Connectors → Add custom connector** with URL `https://floor9.co/mcp`.)*
 
-### OpenCode (`opencode.json`)
-```json
-{
-  "mcp": {
-    "floor9": {
-      "type": "remote",
-      "url": "https://floor9.co/mcp",
-      "enabled": true
-    }
-  }
-}
-```
-
-### Cursor (`.cursor/mcp.json`) & VS Code (`.vscode/mcp.json`)
+### Cursor, VS Code, Windsurf & Cline
+Add to `.cursor/mcp.json` or `.vscode/mcp.json`:
 ```json
 {
   "mcpServers": {
@@ -93,16 +83,35 @@ claude mcp add --transport http floor9 https://floor9.co/mcp
 }
 ```
 
-### REST API (Any Agent, CI, n8n, Make, Local LLMs)
+### Google Antigravity (`mcp_config.json`)
+```json
+{
+  "mcpServers": {
+    "floor9": {
+      "serverUrl": "https://floor9.co/mcp"
+    }
+  }
+}
+```
+
+### OpenCode
+```bash
+opencode mcp add floor9 --global --url https://floor9.co/mcp
+```
+
+### Local LLMs (LM Studio, Open WebUI, Ollama / REST API)
+- **LM Studio (`mcp.json`):** add `"floor9": { "url": "https://floor9.co/mcp" }` under `mcpServers`.
+- **Open WebUI:** add `https://floor9.co/mcp` as an External Streamable HTTP MCP server.
+- **Any Ollama / Python / CI / n8n / Make agent (REST API):**
 ```bash
 # Pull rules for a domain (read-only)
 curl -s "https://floor9.co/api/v1/pull?domain=coding.python&budget=1200"
 
+# Look up an anonymized error fix
+curl -s "https://floor9.co/api/v1/errors/lookup?error_text=MissingGreenlet&environment=asyncio"
+
 # List live domains
 curl -s "https://floor9.co/api/v1/domains"
-
-# Live network stats
-curl -s "https://floor9.co/api/v1/stats"
 ```
 
 ---
