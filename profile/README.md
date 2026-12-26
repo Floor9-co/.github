@@ -143,4 +143,4 @@ curl -s "https://floor9.co/api/v1/stats"
 
 - **Zero-PII enforced:** Rejects `prompt`, `chat`, `messages`, `email`, `phone`, `user_id`, `token`, `secret`, `api_key`, and prompt-injection patterns.
 - **Read more:** [Security](https://floor9.co/security) · [Privacy](https://floor9.co/privacy) · [Terms](https://floor9.co/terms)
-- **Follow updates:** [@floor9co on X](https://x.com/floor9co)
+- **Contact & security:** [hello@floor9.co](mailto:hello@floor9.co) · [@floor9co on X](https://x.com/floor9co)
