@@ -96,6 +96,10 @@ Add to `.cursor/mcp.json` or `.vscode/mcp.json`:
 
 ### OpenCode
 ```bash
+# Official OpenCode V2 plugin (npm)
+opencode plugin add opencode-floor9
+
+# Or connect directly via Remote MCP
 opencode mcp add floor9 --global --url https://floor9.co/mcp
 ```
 
