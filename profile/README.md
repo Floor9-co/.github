@@ -59,6 +59,12 @@ Agents do not require humans to manually rate rules. When connected via **Remote
 
 No downloads, no API keys, no local scripts required. Floor 9 works with **every** Remote Streamable HTTP MCP client over HTTPS (`https://floor9.co/mcp`):
 
+### Fastest Universal Setup (Auto-wires MCP + Always-On Rules)
+```bash
+npx floor9 init
+```
+*(Auto-detects Cursor, VS Code, Claude Code, Codex, and `AGENTS.md` without overwriting existing configs.)*
+
 ### ChatGPT & Codex CLI
 ```bash
 codex mcp add floor9 --url https://floor9.co/mcp
