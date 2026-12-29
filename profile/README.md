@@ -90,10 +90,10 @@ claude mcp add --transport http floor9 https://floor9.co/mcp
 }
 ```
 
-### VS Code (`.vscode/mcp.json`)
+### VS Code Copilot / Claude Code (root `.mcp.json`)
 ```json
 {
-  "servers": {
+  "mcpServers": {
     "floor9": {
       "type": "http",
       "url": "https://floor9.co/mcp"
@@ -101,6 +101,7 @@ claude mcp add --transport http floor9 https://floor9.co/mcp
   }
 }
 ```
+*(Legacy VS Code `.vscode/mcp.json` uses `"servers"` with `"type": "http"`. Running `npx floor9 init` configures both automatically.)*
 
 ### Google Antigravity (`mcp_config.json`)
 ```json
