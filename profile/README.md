@@ -79,12 +79,23 @@ claude mcp add --transport http floor9 https://floor9.co/mcp
 ```
 *(In Claude Desktop/Web/Mobile: **Settings → Connectors → Add custom connector** with URL `https://floor9.co/mcp`.)*
 
-### Cursor, VS Code, Windsurf & Cline
-Add to `.cursor/mcp.json` or `.vscode/mcp.json`:
+### Cursor, Windsurf & Cline (`.cursor/mcp.json`)
 ```json
 {
   "mcpServers": {
     "floor9": {
+      "url": "https://floor9.co/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+```json
+{
+  "servers": {
+    "floor9": {
+      "type": "http",
       "url": "https://floor9.co/mcp"
     }
   }
